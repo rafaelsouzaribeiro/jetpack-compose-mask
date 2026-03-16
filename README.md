@@ -14,7 +14,6 @@ Transformação de máscara: `app/src/main/java/com/example/mask/lib/Mask.kt`
 
 ## Exemplo visual
 
-> Coloque a imagem de demonstração em: `doc/images/exemplo-form.png`
 
 ![Exemplo de TextFields com máscara](doc/images/exemplo-form.jpeg)
 
@@ -32,7 +31,7 @@ Indicado para campos exclusivamente numéricos, como data.
 
 ### 2) Texto e número(`KeyboardType.Text`)
 
-Indicado para campos exclusivamente alfa-numéricos, como cnpj.
+Indicado para campos exclusivamente alfanuméricos, como cnpj.
 
 ```kotlin
 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
